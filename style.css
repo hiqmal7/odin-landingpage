@@ -1,0 +1,222 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.menubar {
+  background-color: #1f2937;
+}
+.header {
+  display: flex;
+  justify-content: space-between;
+  color: white;
+  align-items: center;
+  margin: 0 150px;
+  padding: 10px 0;
+  gap: 40px;
+}
+
+.list {
+  display: flex;
+  gap: 24px;
+}
+
+.list a {
+  color: #fff;
+  text-decoration: none;
+}
+
+/* Main Bar */
+.text {
+  flex: 1;
+}
+
+.main {
+  display: flex;
+  align-items: center;
+  justify-content: center; /* Menjaga konten tetap di tengah layar secara visual */
+  background-color: #1f2937; /* Warna biru gelapmu */
+  width: 100%; /* Lebar penuh layar */
+  min-height: 100vh; /* Tinggi minimal mengikuti tinggi layar (optional) */
+  padding: 50px 10%; /* Padding atas-bawah 50px, kiri-kanan 10% agar teks tidak nempel layar */
+  color: #fff;
+}
+
+.btn-signup {
+  background-color: #3882f6; /* Warna biru cerah sesuai desain */
+  color: white; /* Warna teks */
+  padding: 8px 32px; /* Ukuran tombol (atas-bawah, kiri-kanan) */
+  border: none; /* Menghilangkan garis pinggir bawaan tombol */
+  border-radius: 8px; /* Membuat sudut melengkung */
+  font-weight: bold; /* Menebalkan teks */
+  font-size: 16px;
+  cursor: pointer; /* Mengubah kursor saat disentuh mouse */
+  margin-top: 15px; /* Jarak antara teks paragraf dengan tombol */
+  transition: 0.3s; /* Efek halus saat tombol ditekan */
+}
+
+/* (hover) */
+.btn-signup:hover {
+  background-color: #2563eb; /* Warna biru sedikit lebih gelap */
+}
+
+.ficture {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.ficture img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+/* --- Bagian Container Utama Information --- */
+.info-section {
+  padding: 80px 20px;
+  background-color: #ffffff;
+  text-align: center; /* Menaruh judul di tengah */
+  font-family: sans-serif;
+}
+
+.info-section h2 {
+  font-size: 36px;
+  font-weight: 800; /* Membuat teks sangat tebal sesuai desain */
+  color: #1f2937; /* Warna biru gelap/hitam */
+  margin-bottom: 48px; /* Jarak ke arah deretan kartu */
+}
+
+.card-container {
+  display: flex;
+  justify-content: center; /* Menyusun kartu di tengah secara horizontal */
+  gap: 32px; /* Jarak antar kartu */
+  flex-wrap: wrap; /* Agar kartu otomatis turun jika layar sempit */
+  max-width: 1000px; /* Membatasi lebar agar tidak terlalu melebar di monitor besar */
+  margin: 0 auto; /* Membuat seluruh grup kartu ada di tengah */
+}
+
+.card {
+  width: 160px; /* Lebar kotak informasi */
+  display: flex;
+  flex-direction: column; /* Menyusun kotak dan teks secara vertikal */
+  align-items: center; /* Menyeimbangkan teks di tengah kotak */
+  gap: 8px; /* Jarak kecil antara kotak dan teks */
+}
+
+.image-wrapper {
+  width: 160px;
+  height: 160px;
+  border-radius: 15px; /* Membuat sudut melengkung */
+  overflow: hidden; /* Agar gambar tidak keluar dari sudut melengkung */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #fff; /* Background putih jika gambar belum dimuat */
+}
+
+.image-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Gambar akan memenuhi kotak tanpa gepeng */
+}
+
+.card p {
+  font-size: 16px;
+  color: #4b5563; /* Warna abu-abu gelap agar kontrasnya rendah */
+  line-height: 1.4;
+  margin: 0;
+}
+
+/* --- Quote Section --- */
+.quote-section {
+  background-color: #e5e7eb; /* Abu-abu terang */
+  padding: 100px 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.quote-container {
+  max-width: 800px;
+}
+
+.quote-text {
+  font-size: 36px;
+  font-style: italic;
+  color: #1f2937;
+  font-weight: 300;
+  line-height: 1.2;
+}
+
+.quote-author {
+  text-align: right;
+  font-weight: bold;
+  font-size: 24px;
+  margin-top: 10px;
+  color: #1f2937;
+}
+
+/* --- Call to Action Section --- */
+.cta-section {
+  padding: 80px 20px;
+  display: flex;
+  justify-content: center;
+  background-color: white;
+}
+
+.cta-banner {
+  background-color: #3882f6;
+  padding: 50px 100px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  max-width: 1000px;
+  color: white;
+}
+
+.cta-text h3 {
+  font-size: 24px;
+  margin-bottom: 5px;
+}
+
+.cta-text p {
+  font-size: 18px;
+  opacity: 0.9;
+}
+
+.btn-outline {
+  background: transparent;
+  color: white;
+  border: 2px solid white;
+  padding: 8px 32px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-outline:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+/* --- Footer --- */
+.footer {
+  background-color: #1f2937;
+  color: #f9faf8;
+  padding: 30px 20px;
+  text-align: center;
+  font-size: 18px;
+}
+
+/* --- Responsif untuk HP --- */
+@media (max-width: 600px) {
+  .info-section h2 {
+    font-size: 28px;
+  }
+  .card-container {
+    gap: 40px;
+  }
+}
